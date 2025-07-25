@@ -1,83 +1,64 @@
-FINBOT is a natural language processing (NLP)-based chatbot that classifies consumer financial complaints and provides contextually relevant responses using a structured knowledge base. Built as a prototype for enhancing customer service automation in financial services, FINBOT integrates semantic similarity techniques, traditional machine learning, and a user-friendly interface for seamless interaction.
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>.</p>
+<hr>
+<h1>💬 FinBot: Intelligent Complaint Classification and Semantic Resolution Assistant</h1>
+<hr>
+<h2>📘 Executive Summary</h2>
+<p><strong>FinBot</strong> is an AI-driven financial complaint classification and resolution system designed to automate the triaging, categorization, and response suggestion for consumer financial issues. Powered by <strong>sentence embeddings</strong>, <strong>hierarchical machine learning models</strong>, and a <strong>semantic knowledge base</strong>, FinBot efficiently understands and routes customer complaints using advanced Natural Language Processing (NLP) techniques.</p>
+<p>Built using real-world data from the <strong>Consumer Financial Protection Bureau (CFPB)</strong>, FinBot serves as the backbone for:</p>
+<ul>
+<li>
+<p>AI-powered customer support bots</p>
+</li>
+<li>
+<p>Complaint routing systems</p>
+</li>
+<li>
+<p>Semantic search engines in compliance and financial service platforms</p>
+</li>
+</ul>
+<hr>
+<h2>🎯 Project Goals</h2>
+<ul>
+<li>
+<p>Automate the classification of financial complaints into <strong>Product → Sub-product → Issue</strong> categories</p>
+</li>
+<li>
+<p>Build a <strong>semantic knowledge base</strong> from real-world complaints for retrieval-based guidance</p>
+</li>
+<li>
+<p>Enable <strong>natural language understanding</strong> for chatbots and support agents</p>
+</li>
+<li>
+<p>Achieve scalable, interpretable, and modular deployment-ready architecture</p>
+</li>
+</ul>
+<hr>
+<h2>🧾 Dataset Overview</h2>
 
- Project Objectives
-
-Build a functional NLP chatbot capable of understanding financial complaints.
-
-Classify complaints into product categories using a lightweight ML model.
-
-Leverage BERT-based semantic similarity to match user input with historical complaints.
-
-Deliver a relevant and human-like response drawn from a predefined knowledge base.
-
-💪 Technical Approach
-
-1. Data Preprocessing
-
-Cleaned and tokenized complaint narratives.
-
-Filtered incomplete records.
-
-Combined low-frequency labels into broader categories to improve model performance.
-
-2. Embedding Generation
-
-Used Sentence-BERT to convert complaint narratives into 768-dimensional vectors.
-
-Saved embeddings in .npy format for efficient loading and querying.
-
-3. Classification Engine
-
-Trained TF-IDF + Logistic Regression and SVM models on product/sub-product labels.
-
-Used this initial classification to guide response retrieval.
-
-4. Semantic Search
-
-Calculated cosine similarity between user input and knowledge base embeddings.
-
-Retrieved the most semantically similar complaint and mapped it to the appropriate response.
-
-5. Frontend Interface
-
-Developed using Streamlit for rapid prototyping and live demonstration.
-
-Accepts free-text input from users.
-
-Displays predicted category and relevant response in real-time.
-
-🛋 Challenges & Mitigations
-
-⚠️ Label Imbalance
-
-Problem: Disproportionate representation of certain complaint categories.
-
-Solution: Aggregated minor classes and used stratified sampling during training.
-
-⚠️ Semantic Overlap
-
-Problem: Similar narratives across distinct categories (e.g., billing issues in credit vs. mortgage).
-
-Solution: Combined semantic search with hard classification boundaries.
-
-⚠️ Performance Bottlenecks
-
-Problem: High latency due to real-time BERT embedding computation.
-
-Solution: Precomputed and cached embeddings in .npy format.
-
-⚠️ Data Quality
-
-Problem: Missing narratives and inconsistent product labels.
-
-Solution: Cleaned nulls, standardized labels, and filtered low-quality entries.
-
-✅ Key Outcomes
-
-Developed a context-aware chatbot capable of interpreting nuanced financial complaints.
-
-Achieved fast and relevant response generation using precomputed BERT embeddings.
-
-Delivered an interactive Streamlit app for end-to-end demonstration.
+Feature | Description
+-- | --
+Complaint Narrative | User’s description of the issue (free text)
+Product | High-level category (e.g., “Mortgage”, “Credit card”)
+Sub-product | Specific subcategory (e.g., “FHA mortgage”)
+Issue | Nature of complaint (e.g., “Incorrect info on report”)
 
 
+<hr>
+<h2>✅ Summary</h2>
+<p><strong>FinBot</strong> demonstrates a complete pipeline for understanding, classifying, and resolving customer complaints using modern NLP techniques. With a modular design and high accuracy at every step, it can be integrated into enterprise-scale <strong>customer support</strong>, <strong>compliance triaging</strong>, or <strong>regulatory monitoring</strong> systems.</p>
+<p>It blends:</p>
+<ul>
+<li>
+<p>🧠 Semantic representation (via BERT)</p>
+</li>
+<li>
+<p>🧩 Hierarchical ML classification</p>
+</li>
+<li>
+<p>🔍 Knowledge-based semantic retrieval</p>
+</li>
+</ul>
+
+</html>
